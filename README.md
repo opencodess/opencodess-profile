@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/tytvvv6-source/klein-bot/main/klein_banner.jpg" alt="KLEIN" width="720" />
+<img src="https://raw.githubusercontent.com/opencodess/klein-bot/main/klein_banner.jpg" alt="KLEIN" width="720" />
 
 # KLEIN
 
@@ -36,11 +36,11 @@ KLEIN — десктопный макрос для Windows. Сканирует �
 | [**klein-macro**](https://github.com/opencodess/klein-macro) | Клиент KLEIN для Windows — релизы, документация |
 | [**klein-bot**](https://github.com/opencodess/klein-bot) | Telegram-бот: выдача ключей, файлы, поддержка |
 | [**klein-relay**](https://github.com/opencodess/klein-relay) | Микросервис-релей для API лицензий |
-| [**tytvvv6-source.github.io**](https://github.com/opencodess/tytvvv6-source.github.io) | Исходники сайта |
+| [**сайт-репозиторий**](https://github.com/opencodess/tytvvv6-source.github.io) | Исходники сайта |
 
 ## Где ещё есть KLEIN
 
-- 🌐 **Сайт и гайды**: [tytvvv6-source.github.io/klein-macro](https://opencodess.github.io/klein-macro/)
+- 🌐 **Сайт и гайды**: [opencodess.github.io/klein-macro](https://opencodess.github.io/klein-macro/)
 - 📖 **Гайд по триггеру**: [как настроить за 5 минут](https://opencodess.github.io/klein-macro/trigger.html)
 - 🎮 **FunPay**: [лот 199 ₽](https://funpay.com/lots/offer?id=84321875)
 - ✈️ **Канал**: [t.me/Kleinhvh](https://t.me/Kleinhvh)
