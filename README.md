@@ -36,7 +36,7 @@ KLEIN — десктопный макрос для Windows. Сканирует �
   [**klein-macro**](https://github.com/opencodess/klein-macro)   Клиент KLEIN для Windows — релизы, документация  
   [**klein-bot**](https://github.com/opencodess/klein-bot)   Telegram-бот: выдача ключей, файлы, поддержка  
   [**klein-relay**](https://github.com/opencodess/klein-relay)   Микросервис-релей для API лицензий  
-  [**сайт-репозиторий**](https://github.com/opencodess/tytvvv6-source.github.io)   Исходники сайта  
+  [**исходники сайта**](https://opencodess.github.io/klein-macro/)   Исходники сайта  
 
 ## Где ещё есть KLEIN
 
